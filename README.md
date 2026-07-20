@@ -1,8 +1,16 @@
 ## Hi there 👋
 
-# 💫 About Me:
-# Hi, I'm Shakthi 👋<br><br>🚀 AI Engineer in the making | <br>Building AI agents, RAG systems, and intelligent applications with Python.<br>Passionate about solving real-world problems through machine learning and LLMs.<br><br>👨‍💻 AI & Machine Learning Enthusiast<br>🤖 Building AI Agents, RAG Applications & LLM Projects<br>🌱 Always learning. Always building.<br><br>You can ask me about - AI agents, Retrieval-Augmented Generation (RAG), machine learning models, or full-stack AI applications, I'm constantly experimenting, shipping projects, and improving my craft.<br><br>"Stay curious. Build relentlessly."
+```md
+# 💫 About Me
 
+Hi, I'm **Shakthi** 👋
+
+Building intelligent applications with **AI Agents, RAG, LLMs, and Machine Learning**.
+
+I love transforming complex AI ideas into practical products that solve real-world problems.
+
+**Learning every day. Building every day.**
+```
 
 ## 🌐 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shakthichellappan)
@@ -66,6 +74,17 @@
 
 ---
 [![](https://komarev.com/ghpvc/?username=shakthi-1307&icon=6&color=0)](https://visitcount.itsvg.in)
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shakthi-1307&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=shakthi-1307&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shakthi-1307&theme=tokyo-night&hide_border=true&area=true"/>
+</p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
