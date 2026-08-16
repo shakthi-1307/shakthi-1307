@@ -4,9 +4,6 @@
 
 ### AI Engineer • LLMs • AI Agents • RAG • Machine Learning
 
-<a href="https://github.com/shakthi-1307">
-  <img src="https://komarev.com/ghpvc/?username=shakthi-1307&style=for-the-badge&color=blueviolet" alt="Profile views"/>
-</a>
 <a href="https://github.com/shakthi-1307?tab=followers">
   <img src="https://img.shields.io/github/followers/shakthi-1307?style=for-the-badge&logo=github&label=Followers" alt="Followers"/>
 </a>
