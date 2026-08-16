@@ -140,77 +140,6 @@ I enjoy working across the full AI application stack:
 
 ---
 
-## 🚀 Featured AI Work
-
-<table>
-<tr>
-<td width="50%">
-
-### 🧠 Multi-Agent AI Debate System
-
-A multi-agent workflow where LLM roles argue opposing positions and a separate synthesis step produces the final result.
-
-**Focus:** agent orchestration • role-based prompting • state • multi-agent workflows
-
-<a href="https://github.com/shakthi-1307/Multi-agent-AI-debate-system">
-<img src="https://img.shields.io/badge/View%20Project-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%">
-
-### 🔎 PromptCraft
-
-A context-aware AI application that combines document ingestion, chunking, embeddings, semantic retrieval and LLM generation.
-
-**Focus:** RAG • ChromaDB • LangChain • FastAPI • Ollama • grounded generation
-
-<a href="https://github.com/shakthi-1307">
-<img src="https://img.shields.io/badge/View%20Projects-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧩 AI Engineering Roadmap
-
-```text
-                    ┌──────────────────────────┐
-                    │       AI ENGINEERING     │
-                    └────────────┬─────────────┘
-                                 │
-             ┌───────────────────┼───────────────────┐
-             ▼                   ▼                   ▼
-        LLM Fundamentals      RAG Systems       AI Agents
-             │                   │                   │
-        Transformers        Retrieval          Planning
-        Attention           Embeddings         Tool Calling
-        KV Cache            Vector DBs         Memory / State
-             │                   │                   │
-             └───────────────────┼───────────────────┘
-                                 ▼
-                        Evaluation & Testing
-                                 │
-                ┌────────────────┼────────────────┐
-                ▼                ▼                ▼
-             RAGAS            DeepEval         LangSmith
-                │                │                │
-                └────────────────┼────────────────┘
-                                 ▼
-                       Reliability / LLMOps
-                                 │
-                Observability • Cost • Latency
-                                 │
-                                 ▼
-                         Production AI 🚀
-```
-
----
-
 ## 📈 GitHub Analytics
 
 <div align="center">
@@ -262,3 +191,4 @@ A context-aware AI application that combines document ingestion, chunking, embed
 ### ⭐ If you find something useful, consider starring the repositories!
 
 </div>
+
