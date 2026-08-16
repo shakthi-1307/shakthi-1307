@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0714,50:301B5E,100:7C3AED&height=220&section=header&text=SHAKTHI%20CHELLAPPAN&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%"/>
+
+</div>
+
+<div align="center">
+
 # 👋 Hi, I'm **Shakthi Chellappan**
 
 ### AI Engineer • LLMs • AI Agents • RAG • Machine Learning
