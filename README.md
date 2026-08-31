@@ -223,6 +223,26 @@ Building retrieval pipelines that focus on more than simply retrieving documents
 
 ---
 
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shakthi-1307&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=shakthi-1307&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakthi-1307&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shakthi-1307&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+
+</div>
+
+---
+
 ## 🌐 Connect With Me
 
 <div align="center">
